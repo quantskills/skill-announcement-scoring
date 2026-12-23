@@ -1,16 +1,23 @@
 ---
 name: announcement-scoring
 description: 公司公告利好利空打分 agent。当用户给出 A 股公告（标题或标题+正文），或要求"对公告利好利空打分/公告情感分析/判断某条公告是利好还是利空"时触发。输出每条公告的分数（-100 强利空 ~ +100 强利好）+ 方向（利好/利空/中性）+ 一句话理由，并按个股聚合出利好/利空榜单。
-license: MIT
+license: GPL-3.0-only
 metadata:
   organization: QuantSkills
   project_type: skill
   collection: announcement-scoring
 quantSkills:
+  organization: QuantSkills
+  organization_url: https://github.com/quantskills
+  repository: skill-announcement-scoring
+  repository_url: https://github.com/quantskills/skill-announcement-scoring
+  collection: corporate-action
+  license: GPL-3.0-only
+  maintainer: pandaAI-homework
   project_type: skill
   category: signal-generation
   tags: [quant, announcement, sentiment, scoring, llm]
-  platforms: [claude-code, codex, cursor]
+  platforms: [claude-code, codex, cursor, hermes, openclaw]
   status: community-project
   summary_zh: "公告利好利空打分：规则+LLM 双通道，输出 -100~+100 分数 + 方向 + 理由。"
   summary_en: "A-share announcement bullish/bearish scoring via rule + LLM channels."
@@ -74,3 +81,7 @@ d) 结论：最有信息量的 5 条 + 为什么
 ## 实测成果（2026-09-19 全市场 142 条）
 
 见同目录 `生产产物/公告LLM打分表_20260919.csv`（142 条完整明细）与 `开发产物/references/quality_evidence.md`（利好 38 / 利空 9 / 中性 95，覆盖 57 只股票）。方向判断 0 失误：终止重组/收购、风险提示全部判利空，重组预案/收购/受理全部判利好。
+
+## 运行与维护
+
+本项目由 pandaAI-homework 维护，QuantSkills 发布维护者为 abgyjaguo。五种运行环境均从本文件读取任务边界与使用方法。请保留开发产物和生产产物目录，按 [加载说明](agents/portable-loader.md) 操作。数据来源、运行参数与限制见 [项目清单](skill.yml)。仅供研究与教育，使用前需核对数据权限与适用假设，注意样本偏差和模型风险，不构成投资建议。
