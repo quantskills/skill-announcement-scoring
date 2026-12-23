@@ -20,7 +20,7 @@
 
 > 项目状态：QUANTSKILLS **社区项目（Community Project）**，未经官方审核 / 认证 / 背书。
 
-![tests](https://img.shields.io/badge/offline%20tests-23%20passing-success) ![build](https://img.shields.io/badge/build-signal--type-blue) ![coverage](https://img.shields.io/badge/coverage-142%20announcements-informational) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
+![tests](https://img.shields.io/badge/offline%20tests-23%20passing-success) ![build](https://img.shields.io/badge/build-signal--type-blue) ![coverage](https://img.shields.io/badge/coverage-142%20announcements-informational) ![license](https://img.shields.io/badge/license-GPL--3.0--only-lightgrey)
 
 读 A 股公告（标题 / 正文），判断利好利空方向与强度，输出 `-100（强利空）~ +100（强利好）` 分数 + 方向 + 理由。
 
@@ -101,3 +101,9 @@ score, direction, reason = score_title("关于终止发行股份购买资产...�
 4. 沙箱无外网，公告需外部抓取后离线导入。
 
 > Community Project，仅供量化研究与教育示例，不构成投资建议。打分结果为模型判断，非事实认定。
+
+## 许可与维护
+
+本版本整体按 [GPL-3.0-only](LICENSE) 分发。原有 MIT 代码的版权和许可声明见 [NOTICE.md](NOTICE.md)。第三方数据仍遵循来源方的使用条款。QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。
+
+Cursor、Claude Code、Codex、Hermes 和 OpenClaw 共用根目录 [SKILL.md](SKILL.md)。请保留完整目录，按 [加载说明](agents/portable-loader.md) 从仓库根目录运行。

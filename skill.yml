@@ -3,9 +3,10 @@ metadata:
   organization: QuantSkills
   organization_url: https://github.com/quantskills
   repository: skill-announcement-scoring
+  repository_url: https://github.com/quantskills/skill-announcement-scoring
   project_type: skill
   collection: corporate-action
-  license: MIT
+  license: GPL-3.0-only
   status: community-project
   maintainer: pandaAI-homework
 
@@ -36,6 +37,8 @@ runtimes:
   claude-code: { declaration: 开发产物/SKILL.md, invoke: cli }
   codex:       { declaration: SKILL.md, invoke: cli }
   cursor:      { declaration: SKILL.md, invoke: cli }
+  hermes:      { declaration: SKILL.md, invoke: cli }
+  openclaw:    { declaration: SKILL.md, invoke: cli }
 
 known_limitations:
   - 公告原文来自东方财富 API，需外部抓取（沙箱无外网）
